@@ -1,0 +1,25 @@
+{
+  "name": "MOONFALL: Echoes of the Forgotten",
+  "short_name": "Moonfall",
+  "description": "A pixel-inspired dungeon RPG. Explore, battle bosses, and collect rare gear.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100d1d",
+  "theme_color": "#171329",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
